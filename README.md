@@ -162,6 +162,17 @@ I have collaborated with brands, businesses, and organizations across India and 
 - South India Retail Expo
 - Kerala Vapar Expo
 
+## 🏆 Achievements & Recognition
+
+- Collaborated with **300+ clients** across diverse industries and markets.
+- Contributed to **80+ branding projects**.
+- Executed **120+ marketing campaigns**.
+- Led creative and marketing teams of **10–15 members**.
+- Served as Creative Head for major retail expo branding and marketing projects.
+- Contributed to event marketing and creative execution for expos attracting approximately **10,000 attendees**.
+- Received recognition for creative and website design excellence at **360 Digi Academy**.
+- Recognized for branding and marketing contributions at Kerala's Biggest Retail Expo (2022 & 2024) and Best Marketing Agency in Kerala (2026).
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
