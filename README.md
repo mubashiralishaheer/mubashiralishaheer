@@ -245,6 +245,10 @@ Logo Design | Brand Identity | Branding
 
 💡 *More projects and creative work are available in my portfolio.*
 
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=mubashiralishaheer&label=PROFILE+VIEWS&color=lime&style=for-the-badge)
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
