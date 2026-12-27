@@ -63,25 +63,31 @@ I enjoy exploring new technologies, creating digital experiences, and turning id
 
 *Creativity meets strategy. Ideas become brands. Brands become experiences.*
 
----
-
 ## 🚀 Featured Projects
 
-### 🎨 Branding & Creative Design
-- Brand Identity & Visual Systems
-- Social Media Campaign Creatives
-- Packaging & Print Design
+### 🎨 Branding & Visual Identity
+- Brand Identity Development
+- Logo Design & Visual Systems
+- Packaging Design & Brand Applications
+- Creative Campaigns & Advertising
 
-### 📈 Digital Marketing
-- Brand Growth Strategies
-- Social Media Marketing Campaigns
-- SEO & Performance Marketing
+### 📈 Digital Marketing & Brand Growth
+- Digital Marketing Strategies
+- Social Media Campaigns & Content Creation
+- Performance Marketing & Lead Generation
+- SEO & Online Brand Positioning
 
-### 💻 Web Development
-- WordPress Websites
-- Landing Pages & Digital Experiences
+### 💻 Web Design & Development
+- WordPress Website Development
+- Business Websites & Landing Pages
+- UI/UX Design & Digital Experiences
+- Responsive & Conversion-Focused Websites
 
----
+### 🎬 Creative Production
+- Video Editing & Motion Graphics
+- Advertising Creatives & Promotional Videos
+- AI-Powered Creative Experiments
+- Visual Storytelling & Art Direction
 
 ## ⚡ GitHub Analytics
 
