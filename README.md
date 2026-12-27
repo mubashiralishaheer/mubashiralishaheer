@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.webp" width="100%" alt="Mubashir Ali Shaheer - Creative Portfolio Banner">
+  <img src="Profile-Cover-under-1MB.webp" width="100%" alt="Mubashir Ali Shaheer - Creative Portfolio Banner">
 </p>
 
 # 👋 Hi, I'm Mubashir Ali Shaheer
