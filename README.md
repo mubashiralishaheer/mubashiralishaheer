@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.webp" width="100%" alt="Mubashir Ali Shaheer - Creative Portfolio Banner">
+</p>
+
 # 👋 Hi, I'm Mubashir Ali Shaheer
 
 ### Founder & Creative Head | Graphic Designer | Digital Marketer | Web Developer
