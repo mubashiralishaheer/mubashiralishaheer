@@ -260,3 +260,22 @@ Logo Design | Brand Identity | Branding
 </p>
 
 
+## 🤝 Let's Collaborate
+
+I'm always open to exciting projects, creative collaborations, and meaningful connections.
+
+Whether you're looking for branding, digital marketing, creative direction, or web solutions, let's build something impactful together.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mubashiralishaheer/">
+    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/mubashir_ali_shaheer/">
+    <img src="https://img.shields.io/badge/Follow_My_Work-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Think Creative. Build Brands. Make Impact.</b>
+</p>
+
