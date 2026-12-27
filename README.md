@@ -267,12 +267,9 @@ I'm always open to exciting projects, creative collaborations, and meaningful co
 Whether you're looking for branding, digital marketing, creative direction, or web solutions, let's build something impactful together.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mubashiralishaheer/">
-    <img src="https://img.shields.io/badge/LET'S_CONNECT-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/mubashir_ali_shaheer/">
-    <img src="https://img.shields.io/badge/FOLLOW_MY_WORK-INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+  <a href="https://www.linkedin.com/in/mubashiralishaheer/">🔵 Connect on LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="https://www.instagram.com/mubashir_ali_shaheer/">📸 Follow on Instagram</a>
 </p>
 
 <p align="center">
