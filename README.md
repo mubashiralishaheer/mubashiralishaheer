@@ -2,6 +2,10 @@
   <img src="Profile-Cover-under-1MB.webp" width="100%" alt="Mubashir Ali Shaheer - Creative Portfolio Banner">
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=Creative+Head+%7C+Brand+Strategist;Graphic+Designer+%7C+Digital+Marketer;Web+Developer+%7C+Creative+Technologist;Building+Brands+Through+Creativity+%26+Technology" alt="Typing SVG" />
+</p>
+
 # 👋 Hi, I'm Mubashir Ali Shaheer
 
 ### Founder & Creative Head | Graphic Designer | Digital Marketer | Web Developer
