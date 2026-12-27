@@ -247,7 +247,7 @@ Logo Design | Brand Identity | Branding
 
 ## 👀 Profile Visitors
 
-![Profile Views](https://komarev.com/ghpvc/?username=mubashiralishaheer&label=PROFILE+VIEWS&color=lime&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=mubashiralishaheer&label=PROFILE+VIEWS&color=6C2EB9&style=for-the-badge)
 
 ## 📈 Contribution Activity
 
