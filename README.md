@@ -221,6 +221,30 @@ I have collaborated with brands, businesses, and organizations across India and 
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Adobe Creative Cloud](https://img.shields.io/badge/Creative_Cloud-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
 
+## 📌 Featured Projects
+
+### 🏢 Brand Media Hub
+Founder & Creative Head | Branding, Digital Marketing & Creative Solutions
+
+### 🧬 Pre-Care Diagnostics
+Healthcare Branding | Website Content | Digital Marketing & SEO
+
+### 🥤 Toaz
+Brand Identity | Packaging | Marketing Creatives | Website
+
+### 🛍️ South India Retail Expo
+Creative Direction | Branding | Marketing Campaigns | Event Creatives
+
+### 🎓 360 Digi Academy
+Website Development | Social Media Management | Creative Campaigns
+
+### 🏙️ Souq Route – UAE
+Logo Design | Brand Identity | Branding
+
+---
+
+💡 *More projects and creative work are available in my portfolio.*
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
