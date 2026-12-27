@@ -54,7 +54,7 @@ I enjoy exploring new technologies, creating digital experiences, and turning id
 - [LinkedIn](https://www.linkedin.com/in/mubashiralishaheer/)
 - [Instagram](https://www.instagram.com/mubashir_ali_shaheer/)
 - [YouTube](https://www.youtube.com/@mubashiralishaheer)
-- [Behance](https://www.behance.net/mubashiralishaheer))
+- [Behance](https://www.behance.net/mubashiralishaheer)
 - [Brand Media Hub](https://brandmediahub.com/)
 
 ---
