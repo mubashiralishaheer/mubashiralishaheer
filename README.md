@@ -280,5 +280,5 @@ Whether you're looking for branding, digital marketing, creative direction, or w
 </p>
 
 <p align="center">
-  <img src="footer-banner.webp" width="100%" alt="Think Creative. Build Brands. Make Impact.">
+  <img src="Profile%20%26%20Cover-15.webp" width="100%" alt="Think Creative. Build Brands. Make Impact.">
 </p>
