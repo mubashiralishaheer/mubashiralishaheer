@@ -62,12 +62,16 @@ I enjoy exploring new technologies, creating digital experiences, and turning id
 ### ✨ My Philosophy
 
 *Creativity meets strategy. Ideas become brands. Brands become experiences.*
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mubashiralishaheer&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=mubashiralishaheer&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mubashiralishaheer&theme=tokyonight" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mubashiralishaheer&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashiralishaheer&layout=compact&theme=tokyonight" width="48%" />
+</p>
 
 
