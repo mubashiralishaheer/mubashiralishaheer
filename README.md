@@ -268,10 +268,10 @@ Whether you're looking for branding, digital marketing, creative direction, or w
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mubashiralishaheer/">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/mubashir_ali_shaheer/">
-    <img src="https://img.shields.io/badge/Follow_My_Work-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://img.shields.io/badge/Follow_My_Work-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+    <img src="https://img.shields.io/badge/Follow_My_Work-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
   </a>
 </p>
 
