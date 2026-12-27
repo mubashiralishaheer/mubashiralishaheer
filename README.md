@@ -63,3 +63,11 @@ I enjoy exploring new technologies, creating digital experiences, and turning id
 
 *Creativity meets strategy. Ideas become brands. Brands become experiences.*
 
+<h2 align="center">⚡ GitHub Analytics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mubashiralishaheer&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashiralishaheer&layout=compact&theme=midnight-purple&hide_border=true" height="180"/>
+</p>
+
+
