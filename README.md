@@ -173,6 +173,34 @@ I have collaborated with brands, businesses, and organizations across India and 
 - Received recognition for creative and website design excellence at **360 Digi Academy**.
 - Recognized for branding and marketing contributions at Kerala's Biggest Retail Expo (2022 & 2024) and Best Marketing Agency in Kerala (2026).
 
+## 🚀 Services & Expertise
+
+### 🎨 Creative & Branding
+- Brand Identity & Logo Design
+- Visual Branding & Brand Guidelines
+- Social Media Creatives
+- Packaging & Print Design
+- Brochures, Catalogues & Corporate Profiles
+
+### 📈 Digital Marketing
+- Digital Marketing Strategy
+- Social Media Management
+- Meta Ads & Paid Campaigns
+- Content Strategy & Creative Campaigns
+- Brand Growth & Marketing Consultancy
+
+### 💻 Web & Digital Solutions
+- Website Design & Development
+- WordPress Development
+- Landing Pages & Business Websites
+- UI/UX Design
+
+### 🎬 Creative Production
+- Video Editing & Motion Graphics
+- Promotional Videos
+- Creative Direction
+- Campaign Visual Development
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
