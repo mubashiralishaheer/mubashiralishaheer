@@ -249,6 +249,10 @@ Logo Design | Brand Identity | Branding
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mubashiralishaheer&label=PROFILE+VIEWS&color=lime&style=for-the-badge)
 
+## 📈 Contribution Activity
+
+[![Mubashir's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mubashiralishaheer&theme=react-dark&hide_border=true&area=true)](https://github.com/mubashiralishaheer)
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
