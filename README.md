@@ -89,6 +89,79 @@ I enjoy exploring new technologies, creating digital experiences, and turning id
 - AI-Powered Creative Experiments
 - Visual Storytelling & Art Direction
 
+## 🏢 Client Portfolio
+
+I have collaborated with brands, businesses, and organizations across India and the GCC, delivering creative solutions in branding, graphic design, packaging, digital marketing, and web development.
+
+### 🎨 Branding & Brand Identity
+- Souq Route – UAE
+- Ethal – Layra Enterprises
+- Arybex
+- Diqah
+- Visa Verse
+- Redvoc
+- Sanfix
+- Auto Mark
+- Friska
+- Elev Perfume – UAE
+- Aim Track
+- Eken
+- Clip Culture
+- Yasalam
+
+### 📦 Packaging & Product Design
+- Toaz
+- Sandbond
+- Sanifix
+- Santec
+- Livora
+- Havenly
+- Gulf Masafi
+- Dito
+- Smeet
+- Bread
+- Ethal Tissue
+- Elaria Catalogue
+
+### 💻 Web Design & Digital Marketing
+- 360 Digi Academy
+- 360 Podcast Studio
+- Placdex
+- Toaz
+- Sanfix
+- Diqah
+- Premium Business Consultancy – Qatar
+- Lasval Holidays
+
+### 📚 Editorial & Publication Design
+- Oman Insights Magazine
+- Oman Business Finder Magazine
+- Business Kerala Magazine – 2022
+- Business Kerala Magazine – 2024
+- KMO 10th Anniversary Magazine – Al Kalam
+- TKMCE 2026 Qatar Alumni College Magazine
+- SWAK 2026 Magazine
+
+### 🏢 Corporate & Commercial Design
+- Sakan Realty – Saudi Arabia
+- Blue Whales Shipping Line LLC – UAE
+- ProHire – UAE
+- Liable Group Services
+- Snovers
+- OnePro
+- Quality Architect
+- Arikkath
+- KVES Investment
+- Orial Imara
+- Mawadha
+- Emircom
+- Inspire Meet
+- Pro Packing
+
+### 🎪 Events & Exhibition Marketing
+- South India Retail Expo
+- Kerala Vapar Expo
+
 ## ⚡ GitHub Analytics
 
 <p align="center">
